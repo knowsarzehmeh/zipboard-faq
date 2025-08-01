@@ -1,0 +1,23 @@
+@import url("https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap");
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --color-primary: #8800c8;
+  --color-primary-dark: #2fc1ff;
+  --color-background-primary: #ffffff;
+  --color-background-primary-dark: #1c1c1c;
+  --color-light-grey: #cdcdcd;
+  --font-*: initial;
+  --font-sans: "DM Sans", sans-serif;
+}
+
+@layer components {
+  .container {
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 2rem;
+    text-align: center;
+  }
+}
